@@ -59,3 +59,13 @@ prima di allegare un log a una segnalazione: può contenere nomi degli studenti.
 Le credenziali restano nella configurazione locale di Home Assistant. I dati degli studenti
 (nomi, voti, pagamenti) sono dati personali di minorenni: non condividere screenshot o log senza
 averli oscurati.
+
+
+## Ringraziamenti
+
+Un ringraziamento speciale a [EnrCol](https://github.com/EnrCol)
+per il suo contributo tecnico e per aver condiviso il proprio
+lavoro sul rinnovo automatico della sessione. Grazie al suo
+fork e alle soluzioni adottate sono riuscito a individuare
+e correggere anche il rinnovo automatico in questo progetto.
+Grazie per aver condiviso il tuo lavoro con la community.
